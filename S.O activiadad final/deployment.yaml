@@ -1,1 +1,26 @@
 
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: so-2564981
+  name: so-2564981
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: so-2564981
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: so-2564981
+    spec:
+      containers:
+      - command:
+        - sleep
+        - infinity
+        image: freiner297625/so-2564981:1.0
+        name: so-2564981
+        resources: {}
+status: {}
